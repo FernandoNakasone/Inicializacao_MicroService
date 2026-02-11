@@ -15,7 +15,7 @@ public class HelloController {
 
     @GetMapping
     public ResponseEntity<String> getHello(@RequestParam String saudacao){
-        String response = "Hello " + saudacao + " API RESTful";
+        String response = "Hello " + saudacao + " API RESTful ";
 
         return ResponseEntity.ok(response);
     }
